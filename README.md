@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `attest` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # attest
 
 **An HTTPS client that verifies the server certificate — `verify=False` proven dangerous both ways in CI.**
